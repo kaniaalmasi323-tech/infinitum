@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050b18">
+  <title>INFINITUM | The Science of the Universe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="topbar">
+    <h1>INFINITUM<span>.</span></h1>
+    <p>THE SCIENCE OF THE UNIVERSE</p>
+  </header>
+
+  <aside class="sidebar">
+    <h2>EXPLORE</h2>
+    <button onclick="showHome()">⌂ Home</button>
+    <button onclick="showObject('sun')">☀ The Sun</button>
+    <button onclick="showObject('mercury')">Mercury</button>
+    <button onclick="showObject('venus')">Venus</button>
+    <button onclick="showObject('earth')">Earth</button>
+    <button onclick="showObject('mars')">Mars</button>
+    <button onclick="showObject('jupiter')">Jupiter</button>
+    <button onclick="showObject('saturn')">Saturn</button>
+    <button onclick="showObject('uranus')">Uranus</button>
+    <button onclick="showObject('neptune')">Neptune</button>
+  </aside>
+
+  <main>
+    <section id="home" class="hero">
+      <p class="eyebrow">WELCOME TO THE COSMOS</p>
+      <h2>Explore the <span>Infinite</span></h2>
+      <p>
+        Discover planets, stars and galaxies.
+        Your journey through the universe begins here.
+      </p>
+      <button class="main-button" onclick="showObject('sun')">
+        START EXPLORING ✦
+      </button>
+    </section>
+
+    <section id="object-panel" class="object-panel" hidden>
+      <button class="close-button" onclick="showHome()">✕</button>
+      <div id="object-content"></div>
+    </section>
+  </main>
+
+  <footer>
+    INFINITUM © 2026 — THE SCIENCE OF THE UNIVERSE
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
